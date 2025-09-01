@@ -27,7 +27,7 @@ var ENVIRONMENT_IS_SHELL = !ENVIRONMENT_IS_WEB && !ENVIRONMENT_IS_NODE && !ENVIR
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: /tmp/tmpq6vwvtb7.js
+// include: /tmp/tmp1hjtoweu.js
 
   Module['expectedDataFileDownloads'] ??= 0;
   Module['expectedDataFileDownloads']++;
@@ -192,25 +192,25 @@ Module['FS_createPath']("/", "texture", true, true);
     }
 
     }
-    loadPackage({"files": [{"filename": "/maps/minimal_horizontal.ber", "start": 0, "end": 17}, {"filename": "/maps/minimal_vertical.ber", "start": 17, "end": 36}, {"filename": "/maps/valid1.ber", "start": 36, "end": 105}, {"filename": "/maps/valid2.ber", "start": 105, "end": 314}, {"filename": "/maps/valid3.ber", "start": 314, "end": 566}, {"filename": "/maps/valid4.ber", "start": 566, "end": 1165}, {"filename": "/maps/valid5.ber", "start": 1165, "end": 1918}, {"filename": "/texture/collectible.png", "start": 1918, "end": 3344}, {"filename": "/texture/exit.png", "start": 3344, "end": 11854}, {"filename": "/texture/floor1.png", "start": 11854, "end": 13206}, {"filename": "/texture/player.png", "start": 13206, "end": 14185}, {"filename": "/texture/player_b.png", "start": 14185, "end": 14836}, {"filename": "/texture/player_l.png", "start": 14836, "end": 15843}, {"filename": "/texture/player_r.png", "start": 15843, "end": 16849}, {"filename": "/texture/wall.png", "start": 16849, "end": 21034}], "remote_package_size": 21034});
+    loadPackage({"files": [{"filename": "/maps/valid3.ber", "start": 0, "end": 252}, {"filename": "/texture/collectible.png", "start": 252, "end": 1678}, {"filename": "/texture/exit.png", "start": 1678, "end": 10188}, {"filename": "/texture/floor1.png", "start": 10188, "end": 11540}, {"filename": "/texture/player.png", "start": 11540, "end": 12519}, {"filename": "/texture/player_b.png", "start": 12519, "end": 13170}, {"filename": "/texture/player_l.png", "start": 13170, "end": 14177}, {"filename": "/texture/player_r.png", "start": 14177, "end": 15183}, {"filename": "/texture/wall.png", "start": 15183, "end": 19368}], "remote_package_size": 19368});
 
   })();
 
-// end include: /tmp/tmpq6vwvtb7.js
-// include: /tmp/tmpb5cjif2f.js
+// end include: /tmp/tmp1hjtoweu.js
+// include: /tmp/tmp1k87vrzn.js
 
     // All the pre-js content up to here must remain later on, we need to run
     // it.
     if ((typeof ENVIRONMENT_IS_WASM_WORKER != 'undefined' && ENVIRONMENT_IS_WASM_WORKER) || (typeof ENVIRONMENT_IS_PTHREAD != 'undefined' && ENVIRONMENT_IS_PTHREAD) || (typeof ENVIRONMENT_IS_AUDIO_WORKLET != 'undefined' && ENVIRONMENT_IS_AUDIO_WORKLET)) Module['preRun'] = [];
     var necessaryPreJSTasks = Module['preRun'].slice();
-  // end include: /tmp/tmpb5cjif2f.js
-// include: /tmp/tmpr3vgte27.js
+  // end include: /tmp/tmp1k87vrzn.js
+// include: /tmp/tmp42zgwvco.js
 
     if (!Module['preRun']) throw 'Module.preRun should exist because file support used it; did a pre-js delete it?';
     necessaryPreJSTasks.forEach((task) => {
       if (Module['preRun'].indexOf(task) < 0) throw 'All preRun tasks that exist before user pre-js code should remain after; did you replace Module or modify Module.preRun?';
     });
-  // end include: /tmp/tmpr3vgte27.js
+  // end include: /tmp/tmp42zgwvco.js
 
 
 var arguments_ = [];
@@ -7356,6 +7356,10 @@ async function createWasm() {
       return false;
     };
 
+  var _emscripten_run_script = (ptr) => {
+      eval(UTF8ToString(ptr));
+    };
+
   
   var handleException = (e) => {
       // Certain exception types we do not treat as errors since they are used for
@@ -10633,6 +10637,8 @@ var wasmImports = {
   emscripten_glWaitSync: _emscripten_glWaitSync,
   /** @export */
   emscripten_resize_heap: _emscripten_resize_heap,
+  /** @export */
+  emscripten_run_script: _emscripten_run_script,
   /** @export */
   emscripten_set_main_loop: _emscripten_set_main_loop,
   /** @export */
