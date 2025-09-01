@@ -6,7 +6,7 @@
 /*   By: dhasan <dhasan@student.42heilbronn.de>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/01/30 15:41:19 by dhasan            #+#    #+#             */
-/*   Updated: 2025/08/31 17:23:46 by dhasan           ###   ########.fr       */
+/*   Updated: 2025/09/01 18:44:54 by dhasan           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,10 +41,7 @@ void	update(t_game *game, int y, int x, char direction)
 		free_map(game->map, game->rows);
 		// msg_exit("Congratulation!\nYou Finished The Game.\n", 0);
 
-		emscripten_run_script(
-            "document.getElementById('win-message').innerHTML = 'Congratulations! You Finished The Game.';"
-            "document.getElementById('win-popup').style.display = 'block';"
-        );
+		emscripten_run_script("if(typeof window.gameWon === 'function') window.gameWon();");
 		return;
 	}
 	if (game->map[y][x] == COLLECTIBLE)

@@ -24,7 +24,7 @@
     <!-- Win popup styling is now in style.css -->
     <div id="win-popup">
       <div id="win-message"></div>
-      <button onclick="location.reload()">Reload</button>
+      <button onclick="location.reload()">Play Again</button>
     </div>
 
     <script type="text/javascript">
@@ -35,5 +35,13 @@
     </script>
     
     <script async type="text/javascript" src="so_long_web.js?v=1756411057"></script>
+   
+    <script>
+      // Establish a global function that can be called from C
+      window.gameWon = function() {
+        document.getElementById('win-message').innerHTML = 'Congratulations! You Finished The Game.';
+        document.getElementById('win-popup').style.display = 'block';
+      };
+    </script>
   </body>
 </html>
