@@ -3,6 +3,7 @@ body {
     margin: 0;
     font-family: 'Segoe UI', 'Trebuchet MS', Verdana, sans-serif;
     color: #fbeee6;
+    overflow: hidden; /* disable scrolling*/
 }
 
 #game-area {
@@ -12,17 +13,18 @@ body {
     justify-content: center;
     min-height: 100vh;
     padding-top: 0;
+    position: hidden; /* disable scrolling*/
 }
 
 h1 {
     font-size: 2.8em;
     font-weight: 700;
-    margin-bottom: 18px;
+    margin-bottom: 1px;
     letter-spacing: 1px;
     color: #ff9a8b;
     text-shadow: 0 2px 16px #7c1f1f, 0 0 8px #a33c3c;
     font-family: 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif;
-    background: rgba(94, 9, 9, 0.7);
+    /* background: rgba(94, 9, 9, 0.7); */
     border-radius: 0.5em;
     padding: 0.3em 1em;
 }
@@ -30,23 +32,23 @@ h1 {
 #game-area p {
     font-size: 1.18em;
     color: #ffc8bd;
-    margin-bottom: 28px;
+    margin-bottom: 20px;
     text-align: center;
     line-height: 1.6;
     font-weight: 400;
     text-shadow: 0 1px 8px #7c1f1f;
-    background: rgba(94, 9, 9, 0.5);
+    /* background: rgba(94, 9, 9, 0.5); */
     border-radius: 0.5em;
     padding: 0.7em 1.2em;
     max-width: 540px;
-    box-shadow: 0 2px 12px #1a1117;
+    /* box-shadow: 0 2px 12px #1a1117; */
 }
 
 canvas.emscripten {
     display: block;
     border-radius: 28px;
     margin: 0 auto 32px auto;
-    box-shadow: 0 4px 32px rgba(124, 31, 31, 0.8);
+    /* box-shadow: 0 4px 32px rgba(124, 31, 31, 0.8); */
     width: 950px;
     height: 590px;
     max-width: 90vw;
